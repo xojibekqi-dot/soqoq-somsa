@@ -1,15 +1,15 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
 import { IoMdHome } from "react-icons/io";
 import { ImSpoonKnife } from "react-icons/im";
 import { FaInfoCircle } from "react-icons/fa";
 import { FiPhone } from "react-icons/fi";
 import { FaShoppingCart } from "react-icons/fa";
+import { Link } from 'react-router-dom';
 function NurbekPage() {
   return (
     <>
       <div className='relative'>
-        <img className='w-full h-182' src="/slogo.png" alt="png" />
+        <img className='w-full h-182' src="/soqoq.jpg" alt="png" />
         <div className=''>
           <Link className='absolute top-10 hover:bg-orange-200 left-85 p-2.5 rounded-2xl pl-4 pr-4 flex items-center gap-1'>
             <IoMdHome className='w-6 h-6' />
