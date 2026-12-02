@@ -5,7 +5,7 @@ import { FaInfoCircle } from "react-icons/fa";
 import { FiPhone } from "react-icons/fi";
 import { FaShoppingCart } from "react-icons/fa";
 import { Link } from 'react-router-dom';
-function NurbekPage() {
+function Nurbek() {
   return (
     <>
       <div className='relative'>
@@ -41,4 +41,4 @@ function NurbekPage() {
   )
 }
 
-export default NurbekPage
+export default Nurbek;
