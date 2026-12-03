@@ -19,7 +19,7 @@ function Nurbek() {
             <ImSpoonKnife className='w-5 h-5' />
             Menyu
           </Link>
-          <Link className='absolute top-10 hover:bg-orange-200 left-160 p-2.5 rounded-2xl pl-4 pr-4 flex items-center gap-1'>
+          <Link to={""} className='absolute top-10 hover:bg-orange-200 left-160 p-2.5 rounded-2xl pl-4 pr-4 flex items-center gap-1'>
             <FaInfoCircle className='w-5 h-5' />
             Biz haqimizda
           </Link>
