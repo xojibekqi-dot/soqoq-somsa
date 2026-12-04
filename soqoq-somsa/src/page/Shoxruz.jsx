@@ -19,7 +19,7 @@ function Shoxruz() {
 
         <div className="bg-white rounded-2xl p-3 shadow-md">
           <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" className="w-full h-48 object-cover rounded-xl" />
-          <h2 className="font-bold text-[#542414] mt-3">Soqoq Somsa</h2>
+          <h2 className="font-bold text-[#546282] mt-3">Soqoq Somsa</h2>
           <p className="text-orange-700 font-bold mt-2">18 000 so'm</p>
           <button className="bg-[#542414] text-white w-full py-2 rounded-lg mt-3">Buyurtma</button>
         </div>

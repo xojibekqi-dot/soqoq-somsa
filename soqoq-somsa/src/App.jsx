@@ -10,9 +10,9 @@ const App = () => {
     <>
     <Nurbek/>
     <Routes>
-      <Route path="" element={<Shoxruz />} />
-      <Route path="/xojibek" element={<Xojibek />} />
-      <Route path="/aziz" element={<Aziz />} />
+      <Route path="" element={<><Shoxruz /> <Xojibek /> <Aziz /></>} />
+      
+    
 
     </Routes>
    
