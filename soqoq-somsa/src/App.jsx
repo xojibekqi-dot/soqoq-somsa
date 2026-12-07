@@ -1,23 +1,50 @@
+
 import React from 'react'
-import Nurbek from './page/nurbek'
-import Xojibek from './page/xojibek'
+import { Routes, Route } from "react-router-dom"
+
+import Nurbek from './page/Nurbek'
+import Xojibek from './page/Xojibek'
+import Shoxruz from './page/Shoxruz'
 import Aziz from './page/aziz'
-import { Routes, Route } from "react-router-dom";
-import Shoxruz from './page/Shoxruz';
 
 const App = () => {
   return (
     <>
-    <Nurbek/>
-    <Routes>
-      <Route path="" element={<><Shoxruz /> <Xojibek /> <Aziz /></>} />
-      
-    
+      <Nurbek />
 
-    </Routes>
-   
+      <Routes>
+        {/* Bosh sahifa */}
+        <Route
+          path="/"
+          element={
+            <>
+              <Shoxruz />
+              <Xojibek />
+              <Aziz />
+            </>
+          }
+        />
+
+        {/* Menyu sahifasi */}
+        <Route
+          path="/Menyu"
+          element={<Shoxruz />}
+        />
+
+        {/* Biz haqimizda */}
+        <Route
+          path="/BizHaqimizda"
+          element={<Xojibek />}
+        />
+
+        {/* Aloqa */}
+        <Route
+          path="/aloqa"
+          element={<Aziz />}
+        />
+      </Routes>
     </>
   )
 }
 
-export default App;
+export default App
