@@ -13,6 +13,7 @@ function App() {
       {/* Navbar */}
       <Nurbek />
 
+      {/* Sahifalar */}
       <Routes>
         {/* Bosh sahifa */}
         <Route
@@ -26,23 +27,14 @@ function App() {
           }
         />
 
-        {/* Menyu sahifasi */}
-        <Route
-          path="/Menyu"
-          element={<Shoxruz />}
-        />
+        {/* Menyu */}
+        <Route path="/Menyu" element={<Shoxruz />} />
 
-        {/* Biz haqimizda sahifasi */}
-        <Route
-          path="/BizHaqimizda"
-          element={<Xojibek />}
-        />
+        {/* Biz haqimizda */}
+        <Route path="/BizHaqimizda" element={<Xojibek />} />
 
-        {/* Aloqa sahifasi */}
-        <Route
-          path="/aloqa"
-          element={<Aziz />}
-        />
+        {/* Aloqa */}
+        <Route path="/aloqa" element={<Aziz />} />
       </Routes>
     </>
   )
