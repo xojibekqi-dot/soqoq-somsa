@@ -1,15 +1,16 @@
 
 import React from 'react'
-import { Routes, Route } from "react-router-dom"
+import { Routes, Route } from 'react-router-dom'
 
-import Nurbek from './page/Nurbek'
-import Xojibek from './page/Xojibek'
-import Shoxruz from './page/Shoxruz'
-import Aziz from './page/aziz'
+import Nurbek from './page/Nurbek.jsx'
+import Xojibek from './page/Xojibek.jsx'
+import Shoxruz from './page/Shoxruz.jsx'
+import Aziz from './page/aziz.jsx'
 
-const App = () => {
+function App() {
   return (
     <>
+      {/* Navbar */}
       <Nurbek />
 
       <Routes>
@@ -31,13 +32,13 @@ const App = () => {
           element={<Shoxruz />}
         />
 
-        {/* Biz haqimizda */}
+        {/* Biz haqimizda sahifasi */}
         <Route
           path="/BizHaqimizda"
           element={<Xojibek />}
         />
 
-        {/* Aloqa */}
+        {/* Aloqa sahifasi */}
         <Route
           path="/aloqa"
           element={<Aziz />}
