@@ -27,8 +27,10 @@ function Xojibek() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#fff1e3] text-[#54230e]">
-      {/* Sarlavha */}
+    <div
+      id="biz-haqimizda"
+      className="min-h-screen bg-[#fff1e3] text-[#54230e]"
+    >
       <section className="px-6 py-16 text-center">
         <p className="mb-3 font-semibold uppercase tracking-widest text-amber-700">
           Biz haqimizda
@@ -46,7 +48,6 @@ function Xojibek() {
         </p>
       </section>
 
-      {/* Ma'lumotlar */}
       <section className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-6 pb-16 md:grid-cols-3">
         <div className="rounded-3xl bg-white p-8 text-center shadow-lg">
           <CalendarDays className="mx-auto mb-4 text-amber-700" size={40} />
@@ -67,7 +68,6 @@ function Xojibek() {
         </div>
       </section>
 
-      {/* Bizning joylar */}
       <section className="mx-auto max-w-6xl px-6 pb-16">
         <div className="mb-10 text-center">
           <h2 className="mb-3 text-3xl font-extrabold md:text-4xl">
@@ -127,7 +127,6 @@ function Xojibek() {
         </div>
       </section>
 
-      {/* O'yinlar */}
       <section className="bg-[#54230e] px-6 py-16 text-center text-white">
         <Gamepad2 className="mx-auto mb-5 text-amber-300" size={48} />
 
@@ -143,7 +142,6 @@ function Xojibek() {
         </p>
       </section>
 
-      {/* Yakuniy qism */}
       <section className="px-6 py-14 text-center">
         <Store className="mx-auto mb-4 text-amber-700" size={42} />
 

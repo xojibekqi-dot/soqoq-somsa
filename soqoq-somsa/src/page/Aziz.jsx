@@ -40,9 +40,11 @@ const contacts = [
 
 export default function Aziz() {
   return (
-    <section className="min-h-screen bg-[#FFF5E6] px-5 py-10 sm:py-12 lg:py-[58px] flex items-center justify-center">
+    <section
+      id="aloqa"
+      className="min-h-screen bg-[#FFF5E6] px-5 py-10 sm:py-12 lg:py-[58px] flex items-center justify-center"
+    >
       <div className="w-full max-w-[1192px] mx-auto">
-
         <header className="text-center mb-8 sm:mb-10 lg:mb-[44px]">
           <span className="inline-flex h-[44px] items-center justify-center bg-[#F9D28B] text-[#542309] text-[17px] font-bold tracking-[4px] px-8 rounded-full mb-3 sm:mb-[5px]">
             BIZ BILAN
@@ -102,7 +104,6 @@ export default function Aziz() {
             );
           })}
         </div>
-
       </div>
     </section>
   );

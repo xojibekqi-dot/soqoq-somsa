@@ -10,12 +10,9 @@ import Aziz from './page/Aziz.jsx'
 function App() {
   return (
     <>
-      {/* Navbar */}
       <Nurbek />
 
-      {/* Sahifalar */}
       <Routes>
-        {/* Bosh sahifa */}
         <Route
           path="/"
           element={
@@ -27,13 +24,8 @@ function App() {
           }
         />
 
-        {/* Menyu */}
         <Route path="/Menyu" element={<Shoxruz />} />
-
-        {/* Biz haqimizda */}
         <Route path="/BizHaqimizda" element={<Xojibek />} />
-
-        {/* Aloqa */}
         <Route path="/aloqa" element={<Aziz />} />
       </Routes>
     </>

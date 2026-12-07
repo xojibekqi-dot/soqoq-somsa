@@ -51,10 +51,11 @@ const products = [
 
 function Shoxruz() {
   return (
-    <section className="min-h-screen bg-[#fff5e9] p-5 sm:p-8 lg:p-10">
-
+    <section
+      id="menyu"
+      className="min-h-screen bg-[#fff5e9] p-5 sm:p-8 lg:p-10"
+    >
       <div className="max-w-7xl mx-auto">
-
         <div className="text-center mb-10">
           <p className="text-amber-700 font-bold tracking-widest uppercase mb-3">
             SOQOQ SOMSA
@@ -70,13 +71,11 @@ function Shoxruz() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-
           {products.map((product, index) => (
             <div
               key={index}
               className="bg-white rounded-2xl p-4 shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300"
             >
-
               <img
                 src={product.image}
                 alt={product.name}
@@ -97,10 +96,8 @@ function Shoxruz() {
               >
                 Buyurtma berish
               </a>
-
             </div>
           ))}
-
         </div>
       </div>
     </section>
